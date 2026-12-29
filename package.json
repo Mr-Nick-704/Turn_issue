@@ -1,0 +1,12 @@
+{
+  "name": "firstresponse",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A maintainer cockpit for turning messy GitHub issues into actionable work.",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js",
+    "test": "node src/analysis.test.js",
+    "start": "node server.js"
+  }
+}
